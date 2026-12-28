@@ -3,3 +3,4 @@ to: plain
 standalone: true
 filters:
   - multibib.lua
+  - test/check-meta.lua

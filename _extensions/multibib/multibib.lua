@@ -81,7 +81,7 @@ local function resolve_doc_citations (doc)
   -- remove catch-all bibliography and keep it for future use
   refs_div_with_properties = table.remove(doc.blocks)
   -- restore bibliography to original value
-  doc.meta.bibliography = orig_bib
+  doc.meta.bibliography = bibconf
   return doc
 end
 
